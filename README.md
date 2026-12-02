@@ -51,10 +51,11 @@ source("monte_carlo.R")
 
 Le script installe ggplot2 s'il manque. Les valeurs simulées varient légèrement selon la graine, fixée à 42.
 
+
 ## Aperçu
 
 | Exercice 1 : convergence vers I₁ | Exercice 2 : classique vs antithétique |
 |---|---|
-| ![](figures/1_convergence_I1.png) | ![](figures/2_convergence_I2.png) |
+| ![](1_convergence_I1.png) | ![](2_convergence_I2.png) |
 
-![](figures/2_correlation_antithetique.png)
+![](2_correlation_antithetique.png)
